@@ -1,13 +1,18 @@
 {
-  "latest_date": "2026-11-20",
+  "latest_date": "2026-11-23",
   "symbols_expected": 1522,
-  "symbols_on_latest_date": 1519,
+  "symbols_on_latest_date": 1522,
   "errors": [],
   "warnings": [
     {
       "check": "big_moves",
       "threshold": 0.2,
       "moves": [
+        {
+          "symbol": "APLAPOLLO",
+          "date": "2026-11-23",
+          "return": -0.2129
+        },
         {
           "symbol": "BANSALWIRE",
           "date": "2026-10-06",
