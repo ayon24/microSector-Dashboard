@@ -1,5 +1,5 @@
 {
-  "latest_date": "2026-12-11",
+  "latest_date": "2026-12-15",
   "symbols_expected": 1522,
   "symbols_on_latest_date": 1517,
   "errors": [],
@@ -8,6 +8,11 @@
       "check": "big_moves",
       "threshold": 0.2,
       "moves": [
+        {
+          "symbol": "ADFFOODS",
+          "date": "2026-12-15",
+          "return": 0.2025
+        },
         {
           "symbol": "APLAPOLLO",
           "date": "2026-11-23",
