@@ -1,18 +1,13 @@
 {
-  "latest_date": "2026-12-15",
+  "latest_date": "2026-12-16",
   "symbols_expected": 1522,
-  "symbols_on_latest_date": 1517,
+  "symbols_on_latest_date": 1516,
   "errors": [],
   "warnings": [
     {
       "check": "big_moves",
       "threshold": 0.2,
       "moves": [
-        {
-          "symbol": "ADFFOODS",
-          "date": "2026-12-15",
-          "return": 0.2025
-        },
         {
           "symbol": "APLAPOLLO",
           "date": "2026-11-23",
@@ -52,6 +47,1167 @@
           "symbol": "VERANDA",
           "date": "2026-10-06",
           "return": -0.8603
+        }
+      ]
+    },
+    {
+      "check": "bhavcopy_mismatch",
+      "date": "2026-12-15",
+      "symbols": [
+        {
+          "symbol": "AAREYDRUGS",
+          "ours": 115.55,
+          "nse": 113.63
+        },
+        {
+          "symbol": "AARTIPHARM",
+          "ours": 1171.2,
+          "nse": 1186.3
+        },
+        {
+          "symbol": "ABBOTINDIA",
+          "ours": 27645.0,
+          "nse": 27005.0
+        },
+        {
+          "symbol": "ABFRL",
+          "ours": 34.92,
+          "nse": 34.51
+        },
+        {
+          "symbol": "ACSTECH",
+          "ours": 71.6,
+          "nse": 72.56
+        },
+        {
+          "symbol": "AEROENTER",
+          "ours": 125.27,
+          "nse": 126.55
+        },
+        {
+          "symbol": "AGARIND",
+          "ours": 369.0,
+          "nse": 374.45
+        },
+        {
+          "symbol": "AGI",
+          "ours": 627.5,
+          "nse": 643.8
+        },
+        {
+          "symbol": "AIIL",
+          "ours": 533.85,
+          "nse": 528.3
+        },
+        {
+          "symbol": "AKUMS",
+          "ours": 880.9,
+          "nse": 891.65
+        },
+        {
+          "symbol": "ANUP",
+          "ours": 1756.0,
+          "nse": 1738.0
+        },
+        {
+          "symbol": "APCOTEXIND",
+          "ours": 511.45,
+          "nse": 500.9
+        },
+        {
+          "symbol": "APLAPOLLO",
+          "ours": 1611.9,
+          "nse": 1590.5
+        },
+        {
+          "symbol": "APLLTD",
+          "ours": 1086.0,
+          "nse": 1097.6
+        },
+        {
+          "symbol": "ARMANFIN",
+          "ours": 1547.4,
+          "nse": 1587.6
+        },
+        {
+          "symbol": "ARVIND",
+          "ours": 545.0,
+          "nse": 551.1
+        },
+        {
+          "symbol": "ASIANENE",
+          "ours": 312.0,
+          "nse": 326.2
+        },
+        {
+          "symbol": "ATLANTAELE",
+          "ours": 1352.8,
+          "nse": 1329.3
+        },
+        {
+          "symbol": "AURIONPRO",
+          "ours": 647.0,
+          "nse": 636.55
+        },
+        {
+          "symbol": "AVANTIFEED",
+          "ours": 828.35,
+          "nse": 843.25
+        },
+        {
+          "symbol": "AVL",
+          "ours": 498.75,
+          "nse": 487.45
+        },
+        {
+          "symbol": "AWFIS",
+          "ours": 257.8,
+          "nse": 263.0
+        },
+        {
+          "symbol": "AWHCL",
+          "ours": 306.2,
+          "nse": 302.2
+        },
+        {
+          "symbol": "BAJAJELEC",
+          "ours": 269.95,
+          "nse": 263.1
+        },
+        {
+          "symbol": "BAJAJHLDNG",
+          "ours": 12187.0,
+          "nse": 11972.0
+        },
+        {
+          "symbol": "BALKRISIND",
+          "ours": 2374.5,
+          "nse": 2402.3
+        },
+        {
+          "symbol": "BALUFORGE",
+          "ours": 525.4,
+          "nse": 518.9
+        },
+        {
+          "symbol": "BBL",
+          "ours": 2465.1,
+          "nse": 2418.2
+        },
+        {
+          "symbol": "BBTC",
+          "ours": 1270.6,
+          "nse": 1248.6
+        },
+        {
+          "symbol": "BECTORFOOD",
+          "ours": 215.79,
+          "nse": 218.75
+        },
+        {
+          "symbol": "BHAGCHEM",
+          "ours": 177.81,
+          "nse": 174.27
+        },
+        {
+          "symbol": "BIOCON",
+          "ours": 411.8,
+          "nse": 421.0
+        },
+        {
+          "symbol": "BIRLANU",
+          "ours": 1217.0,
+          "nse": 1195.6
+        },
+        {
+          "symbol": "BIRLAPREC",
+          "ours": 45.55,
+          "nse": 46.22
+        },
+        {
+          "symbol": "BLKASHYAP",
+          "ours": 51.61,
+          "nse": 51.07
+        },
+        {
+          "symbol": "BLUESTARCO",
+          "ours": 1761.6,
+          "nse": 1738.0
+        },
+        {
+          "symbol": "BLUSPRING",
+          "ours": 156.63,
+          "nse": 151.47
+        },
+        {
+          "symbol": "BUILDPRO",
+          "ours": 160.49,
+          "nse": 154.47
+        },
+        {
+          "symbol": "CAMPUS",
+          "ours": 202.41,
+          "nse": 205.18
+        },
+        {
+          "symbol": "CARERATING",
+          "ours": 1675.8,
+          "nse": 1696.0
+        },
+        {
+          "symbol": "CELLO",
+          "ours": 351.5,
+          "nse": 347.5
+        },
+        {
+          "symbol": "CEMPRO",
+          "ours": 1290.2,
+          "nse": 1316.0
+        },
+        {
+          "symbol": "CENTUM",
+          "ours": 4500.0,
+          "nse": 4561.3
+        },
+        {
+          "symbol": "CESC",
+          "ours": 126.36,
+          "nse": 128.08
+        },
+        {
+          "symbol": "CGCL",
+          "ours": 247.64,
+          "nse": 251.84
+        },
+        {
+          "symbol": "COLPAL",
+          "ours": 1697.0,
+          "nse": 1716.1
+        },
+        {
+          "symbol": "COMSYN",
+          "ours": 249.25,
+          "nse": 252.2
+        },
+        {
+          "symbol": "CRAFTSMAN",
+          "ours": 12820.0,
+          "nse": 12957.0
+        },
+        {
+          "symbol": "CROMPTON",
+          "ours": 207.29,
+          "nse": 211.22
+        },
+        {
+          "symbol": "CSBBANK",
+          "ours": 284.05,
+          "nse": 281.1
+        },
+        {
+          "symbol": "CSM",
+          "ours": 73.15,
+          "nse": 75.64
+        },
+        {
+          "symbol": "DALBHARAT",
+          "ours": 1386.1,
+          "nse": 1370.0
+        },
+        {
+          "symbol": "DALMIASUG",
+          "ours": 520.0,
+          "nse": 550.4
+        },
+        {
+          "symbol": "DATAMATICS",
+          "ours": 682.8,
+          "nse": 673.05
+        },
+        {
+          "symbol": "DBCORP",
+          "ours": 141.46,
+          "nse": 143.07
+        },
+        {
+          "symbol": "DBOL",
+          "ours": 153.51,
+          "nse": 157.81
+        },
+        {
+          "symbol": "DEEPAKFERT",
+          "ours": 1432.8,
+          "nse": 1407.9
+        },
+        {
+          "symbol": "DEEPINDS",
+          "ours": 608.7,
+          "nse": 620.75
+        },
+        {
+          "symbol": "DHOOTTRANS",
+          "ours": 1769.9,
+          "nse": 1790.4
+        },
+        {
+          "symbol": "DMCC",
+          "ours": 224.5,
+          "nse": 228.28
+        },
+        {
+          "symbol": "DOMS",
+          "ours": 2322.2,
+          "nse": 2365.4
+        },
+        {
+          "symbol": "DWARKESH",
+          "ours": 47.26,
+          "nse": 47.83
+        },
+        {
+          "symbol": "EASEMYTRIP",
+          "ours": 5.93,
+          "nse": 5.83
+        },
+        {
+          "symbol": "ELANTAS",
+          "ours": 10900.0,
+          "nse": 11062.0
+        },
+        {
+          "symbol": "ELECTHERM",
+          "ours": 591.1,
+          "nse": 576.95
+        },
+        {
+          "symbol": "EMMVEE",
+          "ours": 247.4,
+          "nse": 242.9
+        },
+        {
+          "symbol": "EMPOWER",
+          "ours": 0.88,
+          "nse": 0.84
+        },
+        {
+          "symbol": "EPIGRAL",
+          "ours": 1028.3,
+          "nse": 1013.2
+        },
+        {
+          "symbol": "ERIS",
+          "ours": 1256.2,
+          "nse": 1279.6
+        },
+        {
+          "symbol": "ESAFSFB",
+          "ours": 40.71,
+          "nse": 40.22
+        },
+        {
+          "symbol": "EUROPRATIK",
+          "ours": 203.0,
+          "nse": 196.69
+        },
+        {
+          "symbol": "FEDDERSHOL",
+          "ours": 51.86,
+          "nse": 50.86
+        },
+        {
+          "symbol": "FINCABLES",
+          "ours": 1170.9,
+          "nse": 1130.2
+        },
+        {
+          "symbol": "FORCEMOT",
+          "ours": 25425.0,
+          "nse": 25745.0
+        },
+        {
+          "symbol": "GANESHHOU",
+          "ours": 618.0,
+          "nse": 599.75
+        },
+        {
+          "symbol": "GCSL",
+          "ours": 904.9,
+          "nse": 894.1
+        },
+        {
+          "symbol": "GEMAROMA",
+          "ours": 131.89,
+          "nse": 133.41
+        },
+        {
+          "symbol": "GENCON",
+          "ours": 23.03,
+          "nse": 23.46
+        },
+        {
+          "symbol": "GENESYS",
+          "ours": 163.31,
+          "nse": 161.36
+        },
+        {
+          "symbol": "GESHIP",
+          "ours": 1591.1,
+          "nse": 1553.0
+        },
+        {
+          "symbol": "GHCLTEXTIL",
+          "ours": 153.42,
+          "nse": 150.37
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "ours": 1581.8,
+          "nse": 1601.5
+        },
+        {
+          "symbol": "GOCLCORP",
+          "ours": 309.6,
+          "nse": 305.25
+        },
+        {
+          "symbol": "GOCOLORS",
+          "ours": 244.2,
+          "nse": 241.3
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "ours": 1695.9,
+          "nse": 1717.0
+        },
+        {
+          "symbol": "GRANULES",
+          "ours": 855.35,
+          "nse": 864.9
+        },
+        {
+          "symbol": "GREENLAM",
+          "ours": 232.7,
+          "nse": 235.35
+        },
+        {
+          "symbol": "HESTERBIO",
+          "ours": 2186.5,
+          "nse": 2227.7
+        },
+        {
+          "symbol": "HNDFDS",
+          "ours": 567.0,
+          "nse": 572.75
+        },
+        {
+          "symbol": "HTEL",
+          "ours": 69.6,
+          "nse": 74.23
+        },
+        {
+          "symbol": "IFBIND",
+          "ours": 1225.9,
+          "nse": 1208.6
+        },
+        {
+          "symbol": "IGPL",
+          "ours": 497.4,
+          "nse": 504.8
+        },
+        {
+          "symbol": "IMFA",
+          "ours": 954.2,
+          "nse": 974.35
+        },
+        {
+          "symbol": "INDIANHUME",
+          "ours": 319.65,
+          "nse": 314.4
+        },
+        {
+          "symbol": "INDOCO",
+          "ours": 242.89,
+          "nse": 235.26
+        },
+        {
+          "symbol": "INDOMIM",
+          "ours": 1421.7,
+          "nse": 1450.6
+        },
+        {
+          "symbol": "INDOTECH",
+          "ours": 2073.0,
+          "nse": 2176.1
+        },
+        {
+          "symbol": "INDOTHAI",
+          "ours": 23.64,
+          "nse": 23.32
+        },
+        {
+          "symbol": "INTERARCH",
+          "ours": 295.0,
+          "nse": 306.75
+        },
+        {
+          "symbol": "ISFT",
+          "ours": 128.27,
+          "nse": 131.7
+        },
+        {
+          "symbol": "JAGSNPHARM",
+          "ours": 197.95,
+          "nse": 203.89
+        },
+        {
+          "symbol": "JASH",
+          "ours": 547.85,
+          "nse": 554.25
+        },
+        {
+          "symbol": "JINDALSAW",
+          "ours": 235.42,
+          "nse": 238.09
+        },
+        {
+          "symbol": "JINDWORLD",
+          "ours": 35.79,
+          "nse": 35.34
+        },
+        {
+          "symbol": "JTEKTINDIA",
+          "ours": 114.6,
+          "nse": 113.13
+        },
+        {
+          "symbol": "JUBLCPL",
+          "ours": 1890.7,
+          "nse": 1869.6
+        },
+        {
+          "symbol": "JUBLINGREA",
+          "ours": 572.35,
+          "nse": 565.5
+        },
+        {
+          "symbol": "KABRAEXTRU",
+          "ours": 768.1,
+          "nse": 792.55
+        },
+        {
+          "symbol": "KAVDEFENCE",
+          "ours": 68.5,
+          "nse": 70.0
+        },
+        {
+          "symbol": "KAYNES",
+          "ours": 2654.5,
+          "nse": 2622.0
+        },
+        {
+          "symbol": "KELLTONTEC",
+          "ours": 13.92,
+          "nse": 13.7
+        },
+        {
+          "symbol": "KIRIINDUS",
+          "ours": 469.0,
+          "nse": 463.75
+        },
+        {
+          "symbol": "KLBRENG-B",
+          "ours": 393.5,
+          "nse": 400.45
+        },
+        {
+          "symbol": "KNRCON",
+          "ours": 97.41,
+          "nse": 100.31
+        },
+        {
+          "symbol": "KRBL",
+          "ours": 391.45,
+          "nse": 384.55
+        },
+        {
+          "symbol": "KSHINTL",
+          "ours": 1053.6,
+          "nse": 1042.0
+        },
+        {
+          "symbol": "LENSKART",
+          "ours": 718.35,
+          "nse": 727.45
+        },
+        {
+          "symbol": "LTTS",
+          "ours": 4414.9,
+          "nse": 4476.1
+        },
+        {
+          "symbol": "LUMAXIND",
+          "ours": 5448.0,
+          "nse": 5507.0
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "ours": 2440.3,
+          "nse": 2487.3
+        },
+        {
+          "symbol": "MACPOWER",
+          "ours": 2511.9,
+          "nse": 2582.5
+        },
+        {
+          "symbol": "MANINFRA",
+          "ours": 106.48,
+          "nse": 108.14
+        },
+        {
+          "symbol": "MANORAMA",
+          "ours": 1792.5,
+          "nse": 1773.2
+        },
+        {
+          "symbol": "MANYAVAR",
+          "ours": 478.8,
+          "nse": 483.7
+        },
+        {
+          "symbol": "MARINE",
+          "ours": 463.65,
+          "nse": 469.45
+        },
+        {
+          "symbol": "MASTEK",
+          "ours": 1579.1,
+          "nse": 1595.6
+        },
+        {
+          "symbol": "MBAPL",
+          "ours": 190.5,
+          "nse": 194.18
+        },
+        {
+          "symbol": "MEDICAMEQ",
+          "ours": 250.0,
+          "nse": 245.85
+        },
+        {
+          "symbol": "MENONBE",
+          "ours": 371.5,
+          "nse": 384.75
+        },
+        {
+          "symbol": "MFSL",
+          "ours": 1436.9,
+          "nse": 1412.4
+        },
+        {
+          "symbol": "MILKYMIST",
+          "ours": 304.85,
+          "nse": 308.6
+        },
+        {
+          "symbol": "MMTC",
+          "ours": 51.9,
+          "nse": 50.47
+        },
+        {
+          "symbol": "MOTISONS",
+          "ours": 12.76,
+          "nse": 12.98
+        },
+        {
+          "symbol": "MUKKA",
+          "ours": 25.71,
+          "nse": 26.21
+        },
+        {
+          "symbol": "NAVA",
+          "ours": 539.35,
+          "nse": 532.05
+        },
+        {
+          "symbol": "NETWORK18",
+          "ours": 23.36,
+          "nse": 23.63
+        },
+        {
+          "symbol": "NFL",
+          "ours": 63.02,
+          "nse": 63.92
+        },
+        {
+          "symbol": "NGLFINE",
+          "ours": 2958.6,
+          "nse": 3004.8
+        },
+        {
+          "symbol": "NITINSPIN",
+          "ours": 737.25,
+          "nse": 744.85
+        },
+        {
+          "symbol": "NPST",
+          "ours": 1700.1,
+          "nse": 1674.2
+        },
+        {
+          "symbol": "OMAXE",
+          "ours": 91.55,
+          "nse": 90.09
+        },
+        {
+          "symbol": "OMPOWER",
+          "ours": 145.88,
+          "nse": 144.07
+        },
+        {
+          "symbol": "ORIENTCEM",
+          "ours": 116.59,
+          "nse": 115.25
+        },
+        {
+          "symbol": "PATELRMART",
+          "ours": 240.86,
+          "nse": 247.8
+        },
+        {
+          "symbol": "PGHL",
+          "ours": 5761.0,
+          "nse": 5822.0
+        },
+        {
+          "symbol": "PIRAMALFIN",
+          "ours": 1796.5,
+          "nse": 1815.5
+        },
+        {
+          "symbol": "PNCINFRA",
+          "ours": 127.16,
+          "nse": 129.21
+        },
+        {
+          "symbol": "POLYMED",
+          "ours": 1616.3,
+          "nse": 1661.6
+        },
+        {
+          "symbol": "PONNIERODE",
+          "ours": 336.35,
+          "nse": 340.15
+        },
+        {
+          "symbol": "POWERICA",
+          "ours": 451.05,
+          "nse": 463.2
+        },
+        {
+          "symbol": "POWERMECH",
+          "ours": 2482.0,
+          "nse": 2510.6
+        },
+        {
+          "symbol": "PRABHA",
+          "ours": 169.81,
+          "nse": 173.09
+        },
+        {
+          "symbol": "PRECAM",
+          "ours": 106.16,
+          "nse": 109.46
+        },
+        {
+          "symbol": "PREMIERPOL",
+          "ours": 73.4,
+          "nse": 71.73
+        },
+        {
+          "symbol": "PRIORITY",
+          "ours": 235.0,
+          "nse": 232.35
+        },
+        {
+          "symbol": "QUADFUTURE",
+          "ours": 442.9,
+          "nse": 450.4
+        },
+        {
+          "symbol": "RACLGEAR",
+          "ours": 1928.3,
+          "nse": 1893.1
+        },
+        {
+          "symbol": "RAINBOW",
+          "ours": 1314.2,
+          "nse": 1299.2
+        },
+        {
+          "symbol": "RAMCOCEM",
+          "ours": 785.1,
+          "nse": 772.95
+        },
+        {
+          "symbol": "RANEHOLDIN",
+          "ours": 1540.0,
+          "nse": 1511.0
+        },
+        {
+          "symbol": "RBA",
+          "ours": 93.75,
+          "nse": 95.96
+        },
+        {
+          "symbol": "RCF",
+          "ours": 101.04,
+          "nse": 99.41
+        },
+        {
+          "symbol": "REGAAL",
+          "ours": 101.27,
+          "nse": 102.86
+        },
+        {
+          "symbol": "RELAXO",
+          "ours": 257.65,
+          "nse": 262.15
+        },
+        {
+          "symbol": "RELTD",
+          "ours": 131.83,
+          "nse": 134.12
+        },
+        {
+          "symbol": "RENUKA",
+          "ours": 20.04,
+          "nse": 20.46
+        },
+        {
+          "symbol": "RESPONIND",
+          "ours": 134.31,
+          "nse": 132.46
+        },
+        {
+          "symbol": "RITCO",
+          "ours": 235.0,
+          "nse": 229.2
+        },
+        {
+          "symbol": "RPEL",
+          "ours": 2126.0,
+          "nse": 2096.6
+        },
+        {
+          "symbol": "RRKABEL",
+          "ours": 1616.7,
+          "nse": 1600.0
+        },
+        {
+          "symbol": "RUBICON",
+          "ours": 2000.7,
+          "nse": 2051.2
+        },
+        {
+          "symbol": "RUSTOMJEE",
+          "ours": 365.55,
+          "nse": 371.0
+        },
+        {
+          "symbol": "SAILIFE",
+          "ours": 2033.0,
+          "nse": 2076.3
+        },
+        {
+          "symbol": "SAMBHV",
+          "ours": 181.4,
+          "nse": 184.54
+        },
+        {
+          "symbol": "SAMMAANCAP",
+          "ours": 131.87,
+          "nse": 130.54
+        },
+        {
+          "symbol": "SANATHAN",
+          "ours": 611.7,
+          "nse": 619.2
+        },
+        {
+          "symbol": "SAPPHIRE",
+          "ours": 206.54,
+          "nse": 211.22
+        },
+        {
+          "symbol": "SASKEN",
+          "ours": 2134.6,
+          "nse": 2111.1
+        },
+        {
+          "symbol": "SBCL",
+          "ours": 1182.5,
+          "nse": 1170.6
+        },
+        {
+          "symbol": "SEAMECLTD",
+          "ours": 1380.4,
+          "nse": 1366.0
+        },
+        {
+          "symbol": "SEPC",
+          "ours": 3.61,
+          "nse": 3.57
+        },
+        {
+          "symbol": "SGRL",
+          "ours": 830.0,
+          "nse": 807.35
+        },
+        {
+          "symbol": "SHANKESH",
+          "ours": 76.19,
+          "nse": 74.63
+        },
+        {
+          "symbol": "SHAREINDIA",
+          "ours": 171.41,
+          "nse": 176.3
+        },
+        {
+          "symbol": "SHILCTECH",
+          "ours": 3300.1,
+          "nse": 3262.6
+        },
+        {
+          "symbol": "SHINDL",
+          "ours": 154.21,
+          "nse": 156.3
+        },
+        {
+          "symbol": "SHIVALIK",
+          "ours": 266.45,
+          "nse": 272.35
+        },
+        {
+          "symbol": "SIGNATURE",
+          "ours": 850.15,
+          "nse": 836.75
+        },
+        {
+          "symbol": "SIMPLEXINF",
+          "ours": 264.0,
+          "nse": 267.95
+        },
+        {
+          "symbol": "SJS",
+          "ours": 2165.2,
+          "nse": 2209.7
+        },
+        {
+          "symbol": "SKFINDIA",
+          "ours": 1424.4,
+          "nse": 1405.0
+        },
+        {
+          "symbol": "SKYWAYS",
+          "ours": 113.38,
+          "nse": 115.72
+        },
+        {
+          "symbol": "SOBHA",
+          "ours": 1287.9,
+          "nse": 1274.6
+        },
+        {
+          "symbol": "SOMANYCERA",
+          "ours": 502.2,
+          "nse": 494.1
+        },
+        {
+          "symbol": "SPAL",
+          "ours": 205.45,
+          "nse": 216.75
+        },
+        {
+          "symbol": "SPECTRUM",
+          "ours": 3387.5,
+          "nse": 3482.9
+        },
+        {
+          "symbol": "SPMLINFRA",
+          "ours": 138.2,
+          "nse": 140.18
+        },
+        {
+          "symbol": "STALLION",
+          "ours": 185.97,
+          "nse": 189.91
+        },
+        {
+          "symbol": "STYLEBAAZA",
+          "ours": 688.05,
+          "nse": 695.2
+        },
+        {
+          "symbol": "SUBEXLTD",
+          "ours": 21.34,
+          "nse": 21.65
+        },
+        {
+          "symbol": "SUMEETINDS",
+          "ours": 9.66,
+          "nse": 9.56
+        },
+        {
+          "symbol": "SUNSHINE",
+          "ours": 612.1,
+          "nse": 604.15
+        },
+        {
+          "symbol": "SUPRAJIT",
+          "ours": 458.3,
+          "nse": 452.85
+        },
+        {
+          "symbol": "SUYOG",
+          "ours": 487.85,
+          "nse": 501.35
+        },
+        {
+          "symbol": "TBZ",
+          "ours": 578.0,
+          "nse": 584.75
+        },
+        {
+          "symbol": "TCIEXP",
+          "ours": 383.75,
+          "nse": 388.1
+        },
+        {
+          "symbol": "TEGA",
+          "ours": 1552.6,
+          "nse": 1536.0
+        },
+        {
+          "symbol": "TGVSL",
+          "ours": 110.23,
+          "nse": 109.13
+        },
+        {
+          "symbol": "TIIL",
+          "ours": 2870.1,
+          "nse": 2901.0
+        },
+        {
+          "symbol": "TIMEX",
+          "ours": 721.05,
+          "nse": 713.65
+        },
+        {
+          "symbol": "TIMKEN",
+          "ours": 3001.1,
+          "nse": 3036.4
+        },
+        {
+          "symbol": "TIRUMALCHM",
+          "ours": 115.24,
+          "nse": 113.83
+        },
+        {
+          "symbol": "TMB",
+          "ours": 720.55,
+          "nse": 702.9
+        },
+        {
+          "symbol": "TSFINV",
+          "ours": 444.4,
+          "nse": 450.65
+        },
+        {
+          "symbol": "TURTLEMINT",
+          "ours": 58.78,
+          "nse": 57.82
+        },
+        {
+          "symbol": "UTIAMC",
+          "ours": 830.55,
+          "nse": 821.25
+        },
+        {
+          "symbol": "UTLSOLAR",
+          "ours": 297.5,
+          "nse": 305.85
+        },
+        {
+          "symbol": "UTTAMSUGAR",
+          "ours": 385.45,
+          "nse": 389.45
+        },
+        {
+          "symbol": "VENTIVE",
+          "ours": 513.1,
+          "nse": 505.2
+        },
+        {
+          "symbol": "VINATIORGA",
+          "ours": 1115.5,
+          "nse": 1075.4
+        },
+        {
+          "symbol": "VISHNU",
+          "ours": 535.05,
+          "nse": 526.65
+        },
+        {
+          "symbol": "VSSL",
+          "ours": 390.1,
+          "nse": 394.55
+        },
+        {
+          "symbol": "WELCORP",
+          "ours": 2238.1,
+          "nse": 2213.2
+        },
+        {
+          "symbol": "WELSPLSOL",
+          "ours": 42.37,
+          "nse": 41.57
+        },
+        {
+          "symbol": "WESTLIFE",
+          "ours": 614.1,
+          "nse": 621.35
+        },
+        {
+          "symbol": "WHEELS",
+          "ours": 2177.9,
+          "nse": 2208.8
+        },
+        {
+          "symbol": "WHIRLPOOL",
+          "ours": 820.0,
+          "nse": 804.15
+        },
+        {
+          "symbol": "WINDLAS",
+          "ours": 928.9,
+          "nse": 938.85
+        },
+        {
+          "symbol": "WONDERLA",
+          "ours": 483.5,
+          "nse": 488.45
+        },
+        {
+          "symbol": "YATHARTH",
+          "ours": 1096.9,
+          "nse": 1084.0
+        },
+        {
+          "symbol": "ZEEMEDIA",
+          "ours": 6.91,
+          "nse": 7.04
         }
       ]
     }
