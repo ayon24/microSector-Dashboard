@@ -1,14 +1,14 @@
 {
-  "latest_date": "2026-12-22",
+  "latest_date": "2026-12-23",
   "symbols_expected": 1522,
   "symbols_on_latest_date": 1517,
   "errors": [],
   "warnings": [
     {
-      "check": "gaps",
+      "check": "stale",
       "symbol": "HINDWAREAP",
-      "missing_sessions": 5,
-      "of": 60
+      "last_date": "2026-12-15",
+      "sessions_behind": 6
     },
     {
       "check": "big_moves",
