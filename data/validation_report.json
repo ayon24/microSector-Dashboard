@@ -1,5 +1,5 @@
 {
-  "latest_date": "2026-12-23",
+  "latest_date": "2026-12-24",
   "symbols_expected": 1522,
   "symbols_on_latest_date": 1517,
   "errors": [],
@@ -8,7 +8,7 @@
       "check": "stale",
       "symbol": "HINDWAREAP",
       "last_date": "2026-12-15",
-      "sessions_behind": 6
+      "sessions_behind": 7
     },
     {
       "check": "big_moves",
@@ -43,6 +43,11 @@
           "symbol": "POLICYBZR",
           "date": "2026-09-24",
           "return": -0.36
+        },
+        {
+          "symbol": "SBCL",
+          "date": "2026-12-15",
+          "return": -0.6799
         },
         {
           "symbol": "TAALTECH",
