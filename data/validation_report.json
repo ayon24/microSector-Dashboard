@@ -1,14 +1,14 @@
 {
-  "latest_date": "2026-12-29",
+  "latest_date": "2026-12-30",
   "symbols_expected": 1522,
-  "symbols_on_latest_date": 1517,
+  "symbols_on_latest_date": 1516,
   "errors": [],
   "warnings": [
     {
       "check": "stale",
       "symbol": "HINDWAREAP",
       "last_date": "2026-12-15",
-      "sessions_behind": 9
+      "sessions_behind": 10
     },
     {
       "check": "big_moves",
@@ -30,6 +30,11 @@
           "return": -0.9089
         },
         {
+          "symbol": "CUPID",
+          "date": "2026-12-30",
+          "return": -0.23
+        },
+        {
           "symbol": "KAPSTON",
           "date": "2026-03-02",
           "return": 0.5
@@ -38,6 +43,11 @@
           "symbol": "KPEL",
           "date": "2026-11-09",
           "return": 0.2288
+        },
+        {
+          "symbol": "PATANJALI",
+          "date": "2026-12-30",
+          "return": -0.2308
         },
         {
           "symbol": "POLICYBZR",
