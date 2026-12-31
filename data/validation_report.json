@@ -1,5 +1,5 @@
 {
-  "latest_date": "2026-12-30",
+  "latest_date": "2026-12-31",
   "symbols_expected": 1522,
   "symbols_on_latest_date": 1516,
   "errors": [],
@@ -8,7 +8,7 @@
       "check": "stale",
       "symbol": "HINDWAREAP",
       "last_date": "2026-12-15",
-      "sessions_behind": 10
+      "sessions_behind": 11
     },
     {
       "check": "big_moves",
@@ -33,6 +33,11 @@
           "symbol": "CUPID",
           "date": "2026-12-30",
           "return": -0.23
+        },
+        {
+          "symbol": "CUPID",
+          "date": "2026-12-31",
+          "return": -0.3215
         },
         {
           "symbol": "KAPSTON",
