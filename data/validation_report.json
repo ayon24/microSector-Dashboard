@@ -1,5 +1,5 @@
 {
-  "latest_date": "2026-12-31",
+  "latest_date": "2027-01-01",
   "symbols_expected": 1522,
   "symbols_on_latest_date": 1516,
   "errors": [],
@@ -8,7 +8,7 @@
       "check": "stale",
       "symbol": "HINDWAREAP",
       "last_date": "2026-12-15",
-      "sessions_behind": 11
+      "sessions_behind": 12
     },
     {
       "check": "big_moves",
